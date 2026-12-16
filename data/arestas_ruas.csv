@@ -1,0 +1,16 @@
+﻿origem,destino,distancia_km,tempo_pico_min,rua
+N0,N1,1.1,6,Av. Central
+N0,N4,2.4,12,Rua das Palmeiras
+N0,N5,3.1,15,Av. Brasil
+N0,N9,2.2,11,Rua do Comercio
+N1,N2,2.3,10,Rua XV de Novembro
+N1,N9,1.8,9,Av. Central
+N2,N3,2.9,13,Rua Sao Paulo
+N2,N9,2.6,12,Alameda dos Pinheiros
+N3,N4,2.2,11,Rua das Acacias
+N4,N5,3.4,16,Av. do Contorno
+N5,N6,2.5,11,Rua Industrial
+N6,N7,3.2,14,Av. das Nacoes
+N6,N8,4.1,18,Estrada Velha
+N7,N8,2.1,9,Rua do Mirante
+N8,N9,2.4,11,Av. Paulista

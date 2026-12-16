@@ -1,0 +1,11 @@
+﻿id,nome,x,y,demanda_pedidos,tipo
+N0,Base Sabor Express (Centro),5.0,5.0,0,base
+N1,Praca da Matriz,4.2,5.8,2,entrega
+N2,Vila Nova,2.0,6.5,3,entrega
+N3,Jardim das Flores,1.5,3.5,2,entrega
+N4,Bela Vista,3.2,2.2,4,entrega
+N5,Parque Industrial,6.5,2.0,3,entrega
+N6,Jardim Paulista,8.2,3.8,2,entrega
+N7,Alto da Colina,8.5,7.0,3,entrega
+N8,Vila Industrial,6.8,8.2,2,entrega
+N9,Estacao Central,5.2,7.4,4,entrega
